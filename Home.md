@@ -1,7 +1,4 @@
----
-title: 'Eldora UI'
-description: 'UI Reausable component library'
----
+## ELDORA UI
 
 ## INTRODUCTION
 Create Animated landing pages with components that you can copy and paste into your apps.
